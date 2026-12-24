@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#35191e">
+  <meta name="description" content="Une petite surprise vous attend.">
+  <title>Un souvenir à partager — Bon cadeau</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+  <main>
+    <section class="intro" id="accueil">
+      <p class="eyebrow"><span></span> ÉDITION SPÉCIALE · NOËL 2026 <span></span></p>
+      <h1>Un instant,<br><em>un souvenir éternel.</em></h1>
+      <p class="intro-copy">Une petite attention rien que pour vous.</p>
+
+      <div class="envelope-stage" id="envelopeStage">
+        <div class="envelope-shadow"></div>
+        <div class="envelope" id="envelope">
+          <div class="envelope-back"></div>
+          <div class="letter">
+            <div class="letter-inner">
+              <span class="letter-kicker">UNE SURPRISE VOUS ATTEND</span>
+              <span class="letter-title">Pour vous,<br>avec affection.</span>
+              <span class="letter-rule"></span>
+              <span class="letter-small">À découvrir ensemble</span>
+            </div>
+          </div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+          <div class="wax-seal">✦</div>
+        </div>
+      </div>
+
+      <button class="reveal-button" id="revealButton" type="button">
+        <span>Découvrir votre cadeau</span><span class="button-arrow">↗</span>
+      </button>
+      <p class="hint">Une petite surprise se cache dans cette enveloppe</p>
+      <div class="scroll-note" aria-hidden="true">FAITES DÉFILER <span>↓</span></div>
+    </section>
+
+    <section class="gift-section" id="cadeau" aria-live="polite">
+      <div class="section-ornament">✦</div>
+      <p class="eyebrow dark">UN MOMENT À IMMORTALISER</p>
+      <h2>Une séance<br><em>photo vous est offerte.</em></h2>
+      <p class="gift-description">
+        Parce que les plus beaux souvenirs méritent d'être conservés,
+        nous avons le plaisir de vous offrir un moment devant l'objectif,
+        à partager et à garder précieusement.
+      </p>
+      <div class="gold-line"></div>
+      <p class="signature">Avec toute notre affection,</p>
+      <p class="signature-name">Joyeux Noël <span>♥</span></p>
+    </section>
+
+    <section class="details-section" id="details">
+      <div class="details-heading">
+        <p class="eyebrow dark">TOUT CE QU'IL FAUT SAVOIR</p>
+        <h2>Les détails<br><em>de votre séance</em></h2>
+      </div>
+      <div class="details-card">
+        <div class="detail-row">
+          <span class="detail-icon">✧</span>
+          <div><span class="detail-label">DATE</span><strong>26 décembre 2026</strong></div>
+        </div>
+        <div class="detail-row">
+          <span class="detail-icon">◷</span>
+          <div><span class="detail-label">HEURE</span><strong>10h45</strong></div>
+        </div>
+        <div class="detail-row">
+          <span class="detail-icon">♡</span>
+          <div><span class="detail-label">NOMBRE DE PERSONNES</span><strong>10</strong></div>
+        </div>
+        <div class="detail-row">
+          <span class="detail-icon">⌖</span>
+          <div><span class="detail-label">LIEU</span><strong>1876 Rte de Steenvoorde</strong></div>
+        </div>
+        <div class="details-links">
+          <a class="details-link" href="https://www.google.com/maps/search/?api=1&amp;query=1876%20Rte%20de%20Steenvoorde" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon">⌖</span>
+            <span><strong>Voir l’itinéraire</strong><small>Ouvrir le lieu dans Google Maps</small></span>
+            <span class="link-arrow">↗</span>
+          </a>
+          <a class="details-link" href="https://photos.app.goo.gl/etcCTYQocWWPq6Li7" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon">♡</span>
+            <span><strong>Découvrir nos souvenirs</strong><small>Retrouver les photos de la séance</small></span>
+            <span class="link-arrow">↗</span>
+          </a>
+        </div>
+        <p class="details-footnote">Les informations seront précisées lors de la réservation.</p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-star">✦</div>
+      <p>Les plus beaux cadeaux deviennent<br><em>de merveilleux souvenirs.</em></p>
+      <span>NOËL 2026 · AVEC AMOUR</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
